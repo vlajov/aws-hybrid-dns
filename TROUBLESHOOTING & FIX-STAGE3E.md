@@ -89,6 +89,6 @@ nameserver DNSB_PRIVATE_IP
 - Press `Ctrl+O` to save
 - Press `Ctrl+X` to exit
 
-**Note**: This method works without restar but may be overwritten by DHCP on the next reboot.
+**Note**: This method works without restart but may be overwritten by DHCP on the next reboot.
 
 - Both ways should result in DNS queries forwarded through the on-premises DNS servers to Route53 inbound endpoints.
